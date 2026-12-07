@@ -1,12 +1,12 @@
 <div align="center">
 
-# CloudToDrive
+# FileHostersToDrive
 
 <p align="center">
   <b>Download and convert all file-hosting sites to Google Drive, using Google Colab as an intermediary to maximize download speed.</b>
 </p>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/CloudToDrive/blob/main/Colab_Downloader.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb)
 [![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)
 [![Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng_Vi%E1%BB%87t-lightgrey?style=for-the-badge)](docs/README_VI.md)
 
@@ -14,7 +14,7 @@
 
 ---
 
-Many file-hosting sites limit download speeds or drop connections on home networks. CloudToDrive runs [JDownloader 2](https://jdownloader.org/) on Google Colab's high-speed servers to fetch your links first, then automatically transfers each finished file straight into your Google Drive folder.
+Many file-hosting sites limit download speeds or drop connections on home networks. FileHostersToDrive runs [JDownloader 2](https://jdownloader.org/) on Google Colab's high-speed servers to fetch your links first, then automatically transfers each finished file straight into your Google Drive folder.
 
 ## How to use
 
