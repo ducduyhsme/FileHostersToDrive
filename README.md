@@ -3,7 +3,7 @@
 # 🚀 FileHostersToDrive
 
 <p align="center">
-  <b>Google Colab multi-hoster downloader powered by JDownloader 2 Headless, interactive JDSH TUI, and automated Google Drive sync</b>
+  <b>Download and convert all file-hosting sites to Google Drive, using Google Colab as an intermediary to maximize download speed</b>
 </p>
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb)
