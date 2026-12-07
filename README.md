@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🚀 CloudToDrive
+# 🚀 FileHostersToDrive
 
 <p align="center">
   <b>Google Colab multi-hoster downloader powered by JDownloader 2 Headless, interactive JDSH TUI, and automated Google Drive sync</b>
 </p>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/CloudToDrive/blob/main/Colab_Downloader.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb)
 [![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)
 [![Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng_Vi%E1%BB%87t-lightgrey?style=for-the-badge)](docs/README_VI.md)
 
@@ -16,7 +16,7 @@
 
 ## 📖 Overview
 
-**CloudToDrive** is a self-contained Google Colab notebook ([`Colab_Downloader.ipynb`](Colab_Downloader.ipynb)) that combines the official **JDownloader 2 (JD2) Headless** engine, the **[al00x/jdsh](https://github.com/al00x/jdsh)** interactive terminal UI inside a real PTY (`colab-xterm`), an `ipywidgets` Link Adder & Settings toolbar, and a live Google Drive transfer dashboard.
+**FileHostersToDrive** is a self-contained Google Colab notebook ([`Colab_Downloader.ipynb`](Colab_Downloader.ipynb)) that combines the official **JDownloader 2 (JD2) Headless** engine, the **[al00x/jdsh](https://github.com/al00x/jdsh)** interactive terminal UI inside a real PTY (`colab-xterm`), an `ipywidgets` Link Adder & Settings toolbar, and a live Google Drive transfer dashboard.
 
 Instead of writing directly over Google Drive's FUSE filesystem (which often suffers from slow random writes or pre-allocation errors), JDownloader 2 downloads files at full speed into Colab's local staging directory (`/content/downloads`) and a background sync engine automatically transfers each completed file into your chosen Google Drive folder, verifies its exact byte size, and deletes the local staging copy immediately to reclaim Colab disk space.
 
