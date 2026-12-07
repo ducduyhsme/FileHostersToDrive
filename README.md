@@ -23,14 +23,6 @@ Many file-hosting sites limit download speeds or drop connections on home networ
 3. Run **Cell 2**, click **Settings**, and choose the Google Drive folder where you want your files saved.
 4. Paste your links (one per line) and click **Add Links**.
 
-## Inside Cell 2
-
-| Section | What it does |
-| --- | --- |
-| **Add Links & Settings** | Paste multiple URLs at once and pick or create your destination folder on Google Drive. |
-| **JDownloader Panel (TUI)** | Interactive download view right inside the cell to start, pause, and monitor downloads. |
-| **Overall Progress Bar** | Shows total transfer progress (0-100%) for all files moving into Google Drive. |
-| **Per-File Progress** | Compact by default (shows only the latest file). Click **Expand** to view the full list. |
 
 ## Notes
 
