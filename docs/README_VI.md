@@ -23,15 +23,6 @@ Nhiều trang chia sẻ file thường giới hạn băng thông hoặc dễ r�
 3. Chạy **Cell 2**, bấm **Settings** để chọn thư mục lưu trên Google Drive.
 4. Dán các link cần tải (mỗi dòng 1 link) rồi bấm **Add Links**.
 
-## Giao diện trong Cell 2
-
-| Khu vực | Công dụng |
-| --- | --- |
-| **Add Links & Settings** | Dán nhiều link cùng lúc và chọn hoặc tạo thư mục lưu trên Google Drive. |
-| **JDownloader Panel (TUI)** | Bảng điều khiển trực tiếp ngay trong cell để bắt đầu, tạm dừng và theo dõi tiến độ tải. |
-| **Thanh tiến trình chung** | Hiển thị tiến trình tổng (0-100%) khi chuyển toàn bộ danh sách file sang Google Drive. |
-| **Tiến trình từng file** | Mặc định thu gọn (chỉ hiện file mới nhất). Bấm **Expand** để xem toàn bộ danh sách. |
-
 ## Lưu ý
 
 - Không cần tài khoản JDownloader.
