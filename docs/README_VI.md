@@ -6,9 +6,7 @@
   <b>Tải và chuyển file từ các trang chia sẻ dữ liệu sang Google Drive, dùng Google Colab làm cầu nối trung gian để tối đa hóa tốc độ tải.</b>
 </p>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb)
-[![English](https://img.shields.io/badge/Language-English-lightgrey?style=for-the-badge)](../README.md)
-[![Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng_Vi%E1%BB%87t-brightgreen?style=for-the-badge)](README_VI.md)
+[English](README.md) - [Tiếng Việt](docs/README_VI.md)
 
 </div>
 
