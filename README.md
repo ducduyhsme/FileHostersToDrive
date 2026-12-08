@@ -18,7 +18,7 @@ Many file-hosting sites limit download speeds or drop connections on home networ
 
 ## How to use
 
-1. Click **Open In Colab** above (or upload [`Colab_Downloader.ipynb`](Colab_Downloader.ipynb) to [Google Colab](https://colab.research.google.com/)).
+1. Click [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb) (or upload [`Colab_Downloader.ipynb`](Colab_Downloader.ipynb) to [Google Colab](https://colab.research.google.com/)).
 2. Run **Cell 1** and approve access to your Google Drive. Wait about 1 minute on the first run for JDownloader 2 to finish setting up.
 3. Run **Cell 2**, click **Settings**, and choose the Google Drive folder where you want your files saved.
 4. Paste your links (one per line) and click **Add Links**.
