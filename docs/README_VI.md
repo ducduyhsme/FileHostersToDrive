@@ -18,7 +18,7 @@ Nhiều trang chia sẻ file thường giới hạn băng thông hoặc dễ r�
 
 ## Cách sử dụng
 
-1. Bấm nút **Open In Colab** ở trên (hoặc tải file [`Colab_Downloader.ipynb`](../Colab_Downloader.ipynb) lên [Google Colab](https://colab.research.google.com/)).
+1. Bấm nút [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb) (hoặc tải file [`Colab_Downloader.ipynb`](../Colab_Downloader.ipynb) lên [Google Colab](https://colab.research.google.com/)).
 2. Chạy **Cell 1** và cấp quyền truy cập Google Drive. Lần chạy đầu chờ khoảng 1 phút để JDownloader 2 cài đặt xong.
 3. Chạy **Cell 2**, bấm **Settings** để chọn thư mục lưu trên Google Drive.
 4. Dán các link cần tải (mỗi dòng 1 link) rồi bấm **Add Links**.
