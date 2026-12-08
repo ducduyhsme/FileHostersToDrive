@@ -6,9 +6,7 @@
   <b>Download and convert all file-hosting sites to Google Drive, using Google Colab as an intermediary to maximize download speed.</b>
 </p>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ducduyhsme/FileHostersToDrive/blob/main/Colab_Downloader.ipynb)
-[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)
-[![Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng_Vi%E1%BB%87t-lightgrey?style=for-the-badge)](docs/README_VI.md)
+[English](README.md) - [Tiếng Việt](docs/README_VI.md)
 
 </div>
 
